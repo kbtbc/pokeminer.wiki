@@ -1,14 +1,13 @@
-PokeMiner Upgrading:
+**Random Tips and FAQs:**
 
+**PokeMiner Upgrading:**
+```
 git checkout develop
 git pull
 pip3 install -U -r requirements.txt
-
+```
 If you're not on Windows, optional:
-pip3 install cchardet aiodns aiosocks uvloop
-
------------
-Polygon tools: https://www.keene.edu/campus/maps/tool/
+```pip3 install cchardet aiodns aiosocks uvloop```
 
 ----------
 Notification Tip:  Send Everything to Webhooks:
@@ -108,3 +107,9 @@ print_accounts.py  - https://cdn.discordapp.com/attachments/266691017669869568/2
 Q. How can I install the optional python dependencies on Windows?
 
 A. See http://www.lfd.uci.edu/~gohlke/pythonlibs/.  `Use pip3 install [filename]`
+
+-----------
+**Polygon tools:** 
+https://www.keene.edu/campus/maps/tool/
+
+
