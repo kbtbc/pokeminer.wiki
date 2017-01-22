@@ -44,7 +44,7 @@ IGNORE_RARITY = True
 ---------
 **Q. How can I use multiple Hash Keys?**
 
-You can add multiple hash key support by changing HASH_KEY to a tuple of keys and changing this line in worker.py:
+A. You can add multiple hash key support by changing HASH_KEY to a tuple of keys and changing this line in worker.py:
 `self.api.activate_hash_server(config.HASH_KEY)`
 
 to:
