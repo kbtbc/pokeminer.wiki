@@ -13,36 +13,6 @@ If you're not on Windows, optional:
 
 A. See http://www.lfd.uci.edu/~gohlke/pythonlibs/.  `Use pip3 install [filename]`
 
-----------
-**Q: How can I use notification filters to send *everything* to the webhooks?**
-
-A. The easiest way:
-```
-NOTIFY_IDS = None
-NOTIFY_RANKING = None
-ALWAYS_NOTIFY_IDS = tuple(range(1, 152))
-```
-But, it would be faster to enable some filtering in Pokeminer so that it can skip sending stuff to the webhook that will be ignored anyways.  One option would be putting everything in NOTIFY_IDS and overriding their rarity scores.
-
-For example:
-```
-NOTIFY_IDS = (149, 143, 19, 16)
-RARITY_OVERRIDE = {149: 1, 143: .7, 19: 0.2, 16:0.2}
-INITIAL_SCORE = 0.6
-MINIMUM_SCORE = 0.6
-```
-Here they all need to have a total score of at least 0.6. Dragonite has a rarity score of 1, so it only needs a .2 to hit the threshold. Pidgey has a rarity score of 0.2 so it would need perfect IVs to hit it.
-
-Note:  if the rarity scores weren't overridden in that example, they would be generated based on the order listed, so 1, .66, .33, 0.
-
-This should accomplish the same:
-```
-ALWAYS_NOTIFY_IDS = (3, 6, 9, 143, 149)
-INITIAL_SCORE = 0.9
-MINIMUM_SCORE = 0.9
-NOTIFY_IDS = tuple(range(1, 152))
-IGNORE_RARITY = True
-```
 
 **Q. How can I use multiple Hash Keys?**
 
@@ -88,6 +58,36 @@ I have many more spawn points than I can keep up with. So I can either be visiti
 If you can keep up with your spawn points you'll probably have workers ready before 90 seconds have passed.
 
 So with SKIP_TIME at 90, it's iterating through the spawn points and it sees that the spawn point spawned 91 seconds ago, it skips it without even trying to find a worker. The next one spawned 89 seconds ago so it starts trying to find a worker, if there aren't any workers that can get to it under the speed limit it waits a couple seconds and tries again until GIVE_UP seconds have passed since the time it started trying.
+
+**Q: How can I use notification filters to send *everything* to the webhooks?**
+
+A. The easiest way:
+```
+NOTIFY_IDS = None
+NOTIFY_RANKING = None
+ALWAYS_NOTIFY_IDS = tuple(range(1, 152))
+```
+But, it would be faster to enable some filtering in Pokeminer so that it can skip sending stuff to the webhook that will be ignored anyways.  One option would be putting everything in NOTIFY_IDS and overriding their rarity scores.
+
+For example:
+```
+NOTIFY_IDS = (149, 143, 19, 16)
+RARITY_OVERRIDE = {149: 1, 143: .7, 19: 0.2, 16:0.2}
+INITIAL_SCORE = 0.6
+MINIMUM_SCORE = 0.6
+```
+Here they all need to have a total score of at least 0.6. Dragonite has a rarity score of 1, so it only needs a .2 to hit the threshold. Pidgey has a rarity score of 0.2 so it would need perfect IVs to hit it.
+
+Note:  if the rarity scores weren't overridden in that example, they would be generated based on the order listed, so 1, .66, .33, 0.
+
+This should accomplish the same:
+```
+ALWAYS_NOTIFY_IDS = (3, 6, 9, 143, 149)
+INITIAL_SCORE = 0.9
+MINIMUM_SCORE = 0.9
+NOTIFY_IDS = tuple(range(1, 152))
+IGNORE_RARITY = True
+```
 
 ***Misc***
 **Polygon tools:** 
