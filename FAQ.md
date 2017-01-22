@@ -45,10 +45,10 @@ IGNORE_RARITY = True
 **Q. How can I use multiple Hash Keys?**
 
 A. You can add multiple hash key support by changing HASH_KEY to a tuple of keys and changing this line in worker.py:
-`self.api.activate_hash_server(config.HASH_KEY)`
 
-to:
-`self.api.activate_hash_server(choice(config.HASH_KEY))`
+from: `self.api.activate_hash_server(config.HASH_KEY)`
+to: `self.api.activate_hash_server(choice(config.HASH_KEY))`
+
 
 However, pgoapi's mechanism for keeping track of maximum and remaining hashes only applies to the most recently used key, so you'll have a little weirdness with those stats jumping between keys.
 ----------
