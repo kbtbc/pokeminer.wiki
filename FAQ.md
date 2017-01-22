@@ -10,10 +10,9 @@ If you're not on Windows, optional:
 ```pip3 install cchardet aiodns aiosocks uvloop```
 
 ----------
-**Q.  How can I send *everything* to the webhooks (i.e. for PokeAlarm) **
+**Q: How can I send *everything* to the webhooks (i.e. for PokeAlarm)**
 
-A.
-The easiest way:
+A. The easiest way:
 ```
 NOTIFY_IDS = None
 NOTIFY_RANKING = None
@@ -41,7 +40,6 @@ NOTIFY_IDS = tuple(range(1, 152))
 IGNORE_RARITY = True
 ```
 
----------
 **Q. How can I use multiple Hash Keys?**
 
 A. You can add multiple hash key support by changing HASH_KEY to a tuple of keys and changing this line in worker.py:
