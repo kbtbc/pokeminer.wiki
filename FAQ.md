@@ -80,7 +80,7 @@ Here they all need to have a total score of at least 0.6. Dragonite has a rarity
 
 Note:  if the rarity scores weren't overridden in that example, they would be generated based on the order listed, so 1, .66, .33, 0.
 
-This should accomplish the same:
+This should accomplish similar:
 ```
 ALWAYS_NOTIFY_IDS = (3, 6, 9, 143, 149)
 INITIAL_SCORE = 0.9
