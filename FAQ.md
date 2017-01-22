@@ -57,7 +57,7 @@ However, pgoapi's mechanism for keeping track of maximum and remaining hashes on
 
 A: `ACCOUNTS = [['x'], ['y']]`
 
-**Q. What is the differences between known/unknown count in console display vs. map display vs. actual database entries.**
+**Q. What is the differences between known/unknown count in console display vs. map display?**
 
 A.  The console display is based on pickle data stored inside the cell ids.  The map uses the database.   Known are spawn points that it knows the cycle for, unknown/mysteries are spawn points that it doesn't know the cycle for. GetMapObjects returns a list of spawn points for S2 cells. Pokeminer uses those so that it has places to go when it hasn't seen enough pokemon to have many points.  
 
