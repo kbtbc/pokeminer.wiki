@@ -70,23 +70,28 @@ A. This mode tells Pokeminer to skip loading cell points from the pickle files (
 
 A. This mode spreads out the workers evenly over your grid and repeats visits to those initial points if something goes wrong. It does that automatically if no spawn points are known (like on the first run).
 
+**Q. What is the difference between GIVE_UP & SKIP_SPAWN?**
 
 
-GIVE_UP_KNOWN = 75   # try to find a worker for a known spawn for this many seconds before giving up
-GIVE_UP_UNKNOWN = 60 # try to find a worker for an unknown point for this many seconds before giving up
-SKIP_SPAWN = 90      # don't even try to find a worker for a spawn if the spawn time was more than this many seconds ago
-
-If a pokemon spawned 1:30 minutes ago and no worker was able to go there in that 1:30 minutes it will skip.  It skips that point if it spawned more than 90 seconds ago.
-
-I have many more spawn points than I can keep up with. So I can either be visiting them 10 minutes after they spawn and have 20 minutes of warning, or I can be visiting them 90 seconds after and have 28.5 minutes of warning.
-If you can keep up with your spawn points you'll probably have workers ready before 90 seconds have passed.
+A. Using this exampe:
 
 SKIP is whether it tries to find a worker or not.
 
 GIVE_UP is how long it tries to find a worker.
 
+```
+GIVE_UP_KNOWN = 75   # try to find a worker for a known spawn for this many seconds before giving up
+GIVE_UP_UNKNOWN = 60 # try to find a worker for an unknown point for this many seconds before giving up
+SKIP_SPAWN = 90      # don't even try to find a worker for a spawn if the spawn time was more than this many seconds ago
+```
+If a pokemon spawned 1:30 minutes ago and no worker was able to go there in that 1:30 minutes it will skip.  It skips that point if it spawned more than 90 seconds ago.
+
+I have many more spawn points than I can keep up with. So I can either be visiting them 10 minutes after they spawn and have 20 minutes of warning, or I can be visiting them 90 seconds after and have 28.5 minutes of warning.
+If you can keep up with your spawn points you'll probably have workers ready before 90 seconds have passed.
+
 So with SKIP_TIME at 90, it's iterating through the spawn points and it sees that the spawn point spawned 91 seconds ago, it skips it without even trying to find a worker. The next one spawned 89 seconds ago so it starts trying to find a worker, if there aren't any workers that can get to it under the speed limit it waits a couple seconds and tries again until GIVE_UP seconds have passed since the time it started trying.
 
+***Misc***
 **Polygon tools:** 
 https://www.keene.edu/campus/maps/tool/
 
