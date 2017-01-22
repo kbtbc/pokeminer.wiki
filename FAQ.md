@@ -11,12 +11,12 @@ If you're not on Windows, optional:
 
 **Q. How can I install the optional python dependencies on Windows?**
 
-A. See http://www.lfd.uci.edu/~gohlke/pythonlibs/.  `Use pip3 install [filename]`
+See http://www.lfd.uci.edu/~gohlke/pythonlibs/.  `Use pip3 install [filename]`
 
 
 **Q. How can I use multiple Hash Keys?**
 
-A. You can add multiple hash key support by changing HASH_KEY to a tuple of keys and changing this line in worker.py:
+You can add multiple hash key support by changing HASH_KEY to a tuple of keys and changing this line in worker.py:
 
 from: `self.api.activate_hash_server(config.HASH_KEY)`
 to: `self.api.activate_hash_server(choice(config.HASH_KEY))`
@@ -25,24 +25,23 @@ However, pgoapi's mechanism for keeping track of maximum and remaining hashes on
 
 **Q: What is the format to set accounts in config if all have same passwords/provider?**
 
-A: `ACCOUNTS = [['x'], ['y']]`
+`ACCOUNTS = [['x'], ['y']]`
 
 **Q. What is the differences between known/unknown count in console display vs. map display?**
 
-A.  The console display is based on pickle data stored inside the cell ids.  The map uses the database.   Known are spawn points that it knows the cycle for, unknown/mysteries are spawn points that it doesn't know the cycle for. GetMapObjects returns a list of spawn points for S2 cells. Pokeminer uses those so that it has places to go when it hasn't seen enough pokemon to have many points.  
+The console display is based on pickle data stored inside the cell ids.  The map uses the database.   Known are spawn points that it knows the cycle for, unknown/mysteries are spawn points that it doesn't know the cycle for. GetMapObjects returns a list of spawn points for S2 cells. Pokeminer uses those so that it has places to go when it hasn't seen enough pokemon to have many points.  
 
 **Q. What does the `--no-pickle` flag do?**
 
-A. This mode tells Pokeminer to skip loading cell points from the pickle files (and use the database instead?) If you disable MORE_POINTS, it is a good idea to use `--no-pickle`.  It's currently a good idea to use --no-pickle if you change or constrict your scan area since there will likely be mystery points from the old area in spawns.pickle.    Cell (MORE) points don't show up on the map (they are loaded from the database).
+This mode tells Pokeminer to skip loading cell points from the pickle files (and use the database instead?) If you disable MORE_POINTS, it is a good idea to use `--no-pickle`.  It's currently a good idea to use --no-pickle if you change or constrict your scan area since there will likely be mystery points from the old area in spawns.pickle.    Cell (MORE) points don't show up on the map (they are loaded from the database).
 
 **Q. What does the `--bootstrap` flag do?**
 
-A. This mode spreads out the workers evenly over your grid and repeats visits to those initial points if something goes wrong. It does that automatically if no spawn points are known (like on the first run).
+This mode spreads out the workers evenly over your grid and repeats visits to those initial points if something goes wrong. It does that automatically if no spawn points are known (like on the first run).
 
 **Q. What is the difference between GIVE_UP & SKIP_SPAWN?**
 
-
-A.  SKIP is whether it tries to find a worker or not.
+SKIP is whether it tries to find a worker or not.
 
 GIVE_UP is how long it tries to find a worker.
 
@@ -61,7 +60,7 @@ So with SKIP_TIME at 90, it's iterating through the spawn points and it sees tha
 
 **Q: How can I use notification filters to send *everything* to the webhooks?**
 
-A. The easiest way:
+The easiest way:
 ```
 NOTIFY_IDS = None
 NOTIFY_RANKING = None
@@ -89,7 +88,6 @@ NOTIFY_IDS = tuple(range(1, 152))
 IGNORE_RARITY = True
 ```
 
-***Misc***
 **Polygon tools:** 
 https://www.keene.edu/campus/maps/tool/
 
