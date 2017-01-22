@@ -53,10 +53,9 @@ to: `self.api.activate_hash_server(choice(config.HASH_KEY))`
 
 However, pgoapi's mechanism for keeping track of maximum and remaining hashes only applies to the most recently used key, so you'll have a little weirdness with those stats jumping between keys.
 
-**Q: How do i set accounts in config if all have same passwords/provider?**
+**Q: What is the format to set accounts in config if all have same passwords/provider?**
 
 A: `ACCOUNTS = [['x'], ['y']]`
-
 
 **Q. What is the differences between known/unknown count in console display vs. map display vs. actual database entries.**
 
