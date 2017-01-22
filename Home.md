@@ -1,0 +1,1 @@
+Welcome to the Pokeminer wiki.  Currently a brief collection of tips & FAQs under constuction.
