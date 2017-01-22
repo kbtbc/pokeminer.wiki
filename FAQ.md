@@ -72,12 +72,11 @@ A. This mode spreads out the workers evenly over your grid and repeats visits to
 **Q. What is the difference between GIVE_UP & SKIP_SPAWN?**
 
 
-A. Using this exampe:
-
-SKIP is whether it tries to find a worker or not.
+A.  SKIP is whether it tries to find a worker or not.
 
 GIVE_UP is how long it tries to find a worker.
 
+Consider these settings:
 ```
 GIVE_UP_KNOWN = 75   # try to find a worker for a known spawn for this many seconds before giving up
 GIVE_UP_UNKNOWN = 60 # try to find a worker for an unknown point for this many seconds before giving up
