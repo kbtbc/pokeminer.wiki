@@ -10,8 +10,9 @@ If you're not on Windows, optional:
 ```pip3 install cchardet aiodns aiosocks uvloop```
 
 ----------
-Notification Tip:  Send Everything to Webhooks:
+**Q.  How can I send *everything* to the webhooks (i.e. for PokeAlarm) **
 
+A.
 The easiest way:
 ```
 NOTIFY_IDS = None
@@ -32,7 +33,8 @@ Here they all need to have a total score of at least 0.6. Dragonite has a rarity
 Note:  if the rarity scores weren't overridden in that example, they would be generated based on the order listed, so 1, .66, .33, 0.
 
 This should accomplish the same:
-```ALWAYS_NOTIFY_IDS = (3, 6, 9, 143, 149)
+```
+ALWAYS_NOTIFY_IDS = (3, 6, 9, 143, 149)
 INITIAL_SCORE = 0.9
 MINIMUM_SCORE = 0.9
 NOTIFY_IDS = tuple(range(1, 152))
@@ -40,7 +42,7 @@ IGNORE_RARITY = True
 ```
 
 ---------
-Multiple Hash Keys:
+**Q. How can I use multiple Hash Keys?**
 
 You can add multiple hash key support by changing HASH_KEY to a tuple of keys and changing this line in worker.py:
 `self.api.activate_hash_server(config.HASH_KEY)`
