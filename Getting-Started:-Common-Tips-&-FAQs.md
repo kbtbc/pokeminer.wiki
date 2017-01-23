@@ -103,7 +103,7 @@ NOTIFY_IDS = None
 NOTIFY_RANKING = None
 ALWAYS_NOTIFY_IDS = tuple(range(1, 152))
 ```
-But, it would be faster to enable some filtering in Pokeminer so that it can skip sending stuff to the webhook that will be ignored anyways.  One option would be putting everything in NOTIFY_IDS and overriding their rarity scores.
+But, it would be faster and smarter (and use less hashing) to enable some filtering in Pokeminer so that it can skip sending stuff to the webhook that will be ignored anyways.  One option would be putting everything in NOTIFY_IDS and overriding their rarity scores.
 
 For example:
 ```
