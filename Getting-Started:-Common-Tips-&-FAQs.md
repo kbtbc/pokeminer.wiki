@@ -17,7 +17,7 @@ Here are a couple that will work:
 * http://geojson.io/  (note long/lat is reversed in the json) -- good for saving and later editing
 * https://www.keene.edu/campus/maps/tool/
 
-**Q: What is the format to set accounts in config if all have same passwords/provider?**
+**Q: What is the format to use for my accounts in config.py if they all have same passwords/provider?**
 
 `ACCOUNTS = [['x'], ['y']]`
 
