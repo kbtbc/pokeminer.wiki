@@ -1,5 +1,3 @@
-**Random Tips and FAQs:**
-
 **PokeMiner Upgrading:**
 ```
 git checkout develop
