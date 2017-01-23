@@ -65,11 +65,11 @@ Yes, for now the easiest thing is to copy the contents (except pickle files) to 
 
 **Q. What are the differences between known/unknown count in console display vs. map display?**
 
-The console display is based on pickle data stored inside the cell ids.  The map uses the database.   Known are spawn points that it knows the cycle for, unknown/mysteries are spawn points that it doesn't know the cycle for. GetMapObjects returns a list of spawn points for S2 cells. Pokeminer uses those so that it has places to go when it hasn't seen enough pokemon to have many points.  
+The console display is based on pickle data stored inside the cell ids.  The web.py map uses the database.   Known are spawn points that it knows the cycle for, unknown/mysteries are spawn points that it doesn't know the cycle for. GetMapObjects returns a list of spawn points for S2 cells. Pokeminer uses those so that it has places to go when it hasn't seen enough pokemon to have many points.  
 
 **Q. What does the `--no-pickle` flag do?**
 
-This mode tells Pokeminer to skip loading cell points from the pickle files (and use the database instead?) If you disable MORE_POINTS, it is a good idea to use `--no-pickle`.  It's currently a good idea to use --no-pickle if you change or constrict your scan area since there will likely be mystery points from the old area in spawns.pickle.    Cell (MORE) points don't show up on the map (they are loaded from the database).
+This mode tells Pokeminer to skip loading cell points from the pickle files (and use the database instead).  If you disable MORE_POINTS, it is a good idea to use `--no-pickle`.  It is also a good idea to use `--no-pickle` if you change or constrict your scan area since there will likely be mystery points from the old area in spawns.pickle.      Cell (MORE) points don't show up on the map (they are loaded from the database).
 
 **Q. What does the `--bootstrap` flag do?**
 
