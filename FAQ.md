@@ -16,8 +16,8 @@ See http://www.lfd.uci.edu/~gohlke/pythonlibs/.  `Use pip3 install [filename]`
 **Q. What map polygon tools can I use to create my boundaries?** 
 
 Here are a couple that will work:
-http://geojson.io/  (note long/lat is reversed in the json) -- good for saving and later editing
-https://www.keene.edu/campus/maps/tool/
+* http://geojson.io/  (note long/lat is reversed in the json) -- good for saving and later editing
+* https://www.keene.edu/campus/maps/tool/
 
 **Q. Can I use multiple Hash Keys?**
 
