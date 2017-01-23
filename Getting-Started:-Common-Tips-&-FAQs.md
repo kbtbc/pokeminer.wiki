@@ -9,7 +9,7 @@ pip3 install -U -r requirements.txt
 
 **Q. How can I install the optional python dependencies on Windows (not available through pip3)?**
 
-See http://www.lfd.uci.edu/~gohlke/pythonlibs/.  `Use pip3 install [filename]`
+See http://www.lfd.uci.edu/~gohlke/pythonlibs/ for most of the files.  Use `pip3 install [filename]` . Uvloop is not supported on Windows.
 
 **Q. What map polygon tools can I use to create my boundaries?** 
 
