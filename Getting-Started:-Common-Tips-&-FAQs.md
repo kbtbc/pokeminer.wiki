@@ -1,11 +1,11 @@
-**PokeMiner Upgrading:**
+**PokeMiner Upgrading**
+
+This will get you on the most recent `develop` build:
 ```
 git checkout develop
 git pull
 pip3 install -U -r requirements.txt
 ```
-If you're not on Windows, optional:
-```pip3 install cchardet aiodns aiosocks uvloop```
 
 **Q. How can I install the optional python dependencies on Windows (not available through pip3)?**
 
