@@ -19,6 +19,10 @@ Here are a couple that will work:
 * http://geojson.io/  (note long/lat is reversed in the json) -- good for saving and later editing
 * https://www.keene.edu/campus/maps/tool/
 
+**Q: What is the format to set accounts in config if all have same passwords/provider?**
+
+`ACCOUNTS = [['x'], ['y']]`
+
 **Q. Can I use multiple Hash Keys?**
 
 You can add multiple hash key support by changing HASH_KEY to a tuple of keys and changing this line in worker.py:
@@ -28,9 +32,8 @@ to: `self.api.activate_hash_server(choice(config.HASH_KEY))`
 
 Note: pgoapi's mechanism for keeping track of maximum and remaining hashes only applies to the most recently used key, so you'll have a little weirdness with those stats jumping between keys.
 
-**Q: What is the format to set accounts in config if all have same passwords/provider?**
-
-`ACCOUNTS = [['x'], ['y']]`
+**Q. Can I run multiple instances of Pokeminer?**
+Yes, for now the easiest thing is to copy the contents (except pickle files) to a separate directory.  In Windows, you will also need to define a unique `MANAGER_ADDRESS` in config.py for each instance.
 
 **Q. What is the differences between known/unknown count in console display vs. map display?**
 
