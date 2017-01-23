@@ -13,15 +13,20 @@ If you're not on Windows, optional:
 
 See http://www.lfd.uci.edu/~gohlke/pythonlibs/.  `Use pip3 install [filename]`
 
+**Q. What map polygon tools can I use to create my boundaries?** 
 
-**Q. How can I use multiple Hash Keys?**
+Here are a couple that will work:
+http://geojson.io/  (note long/lat is reversed in the json) -- good for saving and later editing
+https://www.keene.edu/campus/maps/tool/
+
+**Q. Can I use multiple Hash Keys?**
 
 You can add multiple hash key support by changing HASH_KEY to a tuple of keys and changing this line in worker.py:
 
 from: `self.api.activate_hash_server(config.HASH_KEY)`
 to: `self.api.activate_hash_server(choice(config.HASH_KEY))`
 
-However, pgoapi's mechanism for keeping track of maximum and remaining hashes only applies to the most recently used key, so you'll have a little weirdness with those stats jumping between keys.
+Note: pgoapi's mechanism for keeping track of maximum and remaining hashes only applies to the most recently used key, so you'll have a little weirdness with those stats jumping between keys.
 
 **Q: What is the format to set accounts in config if all have same passwords/provider?**
 
@@ -89,7 +94,5 @@ NOTIFY_IDS = tuple(range(1, 152))
 IGNORE_RARITY = True
 ```
 
-**Polygon tools:** 
-https://www.keene.edu/campus/maps/tool/
 
 
