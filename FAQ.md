@@ -35,7 +35,7 @@ Note: pgoapi's mechanism for keeping track of maximum and remaining hashes only 
 **Q. Can I run multiple instances of Pokeminer?**
 Yes, for now the easiest thing is to copy the contents (except pickle files) to a separate directory.  In Windows, you will also need to define a unique `MANAGER_ADDRESS` in config.py for each instance.
 
-**Q. What is the differences between known/unknown count in console display vs. map display?**
+**Q. What are the differences between known/unknown count in console display vs. map display?**
 
 The console display is based on pickle data stored inside the cell ids.  The map uses the database.   Known are spawn points that it knows the cycle for, unknown/mysteries are spawn points that it doesn't know the cycle for. GetMapObjects returns a list of spawn points for S2 cells. Pokeminer uses those so that it has places to go when it hasn't seen enough pokemon to have many points.  
 
