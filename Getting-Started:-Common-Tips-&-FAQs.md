@@ -46,7 +46,11 @@ Dots meaning:
 ```
 Other letters: various errors and procedures
 
-**Q. Can I use multiple Hash Keys?**
+**Q. How long will it take to find 100% TTH?**
+
+Depends mostly on the number of workers to spawnpoint density you have.  It will be however long it takes for a worker to go to the same point often enough to get the last 90s of the spawn.  The last 90s is the only time when a valid TTH is sent by Niantic to the client.
+
+**Q. Can I use multiple hash keys?**
 
 You can add multiple hash key support by changing HASH_KEY to a tuple of keys and changing this line in worker.py:
 
