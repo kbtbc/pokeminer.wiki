@@ -21,7 +21,7 @@ Here are a couple that will work:
 
 `ACCOUNTS = [['x'], ['y']]`
 
-**Q. What do the dots represent in the status console?**
+**Q. What do the dots represent in the status display?**
 
 Dots meaning:
 ```        
