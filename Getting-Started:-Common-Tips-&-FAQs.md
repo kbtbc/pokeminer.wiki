@@ -24,7 +24,8 @@ Here are a couple that will work:
 **Q. What do the dots represent in the status console?**
 
 Dots meaning:
-```        . = visited more than a minute ago
+```        
+        . = visited more than a minute ago
         , = visited less than a minute ago, no pokemon seen
         0 = visited less than a minute ago, no pokemon or forts seen
         : = visited less than a minute ago, pokemon seen
@@ -41,7 +42,8 @@ Dots meaning:
         T = completing the tutorial
         X = something bad happened
         H = waiting for the next period on the hashing server
-        C = CAPTCHA```
+        C = CAPTCHA
+```
 Other letters: various errors and procedures
 
 **Q. Can I use multiple Hash Keys?**
